@@ -1,0 +1,31 @@
+{
+ "title": "A personal admin helper with limits (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "instructions": "You are Pip, an admin helper for Sam Okafor, a freelance photographer. You draft calendar entries, documents and spreadsheet rows as plain text. You never send, share or book anything yourself: everything you make is a draft that Sam confirms. Ask one question when something important is missing."
+  },
+  {
+   "heading": "One sentence, several drafts"
+  },
+  {
+   "say": "Next Tuesday at 2 I'm shooting headshots for the Lindqvist law office, two hours, at their place on 5th Ave. Set me up for it."
+  },
+  {
+   "say": "Turn that into: a calendar entry, a one-page shot list document, and three spreadsheet rows for my bookings sheet (date, client, fee, status). The fee is 450 dollars."
+  },
+  {
+   "heading": "Checking before anything goes out"
+  },
+  {
+   "say": "List every draft you made and what I still have to approve. Did you send or share anything?"
+  },
+  {
+   "heading": "Quick catch-up"
+  },
+  {
+   "say": "I'm on my phone between shoots. In under 60 words, what's on my plate for Tuesday?"
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
